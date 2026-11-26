@@ -1,0 +1,20 @@
+[
+    {
+        "id": "1",
+        "name": "checkbook",
+        "quantity": 1,
+        "price": 150.0
+    },
+    {
+        "id": "111",
+        "name": "checkbox",
+        "quantity": 1,
+        "price": 1500.0
+    },
+    {
+        "id": "2",
+        "name": "books ",
+        "quantity": 40,
+        "price": 3500.0
+    }
+]
